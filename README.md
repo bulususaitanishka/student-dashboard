@@ -92,6 +92,60 @@ Student can access only the student portal including:
 ### Admin Login
 
 Email:
-
 ```txt
 admin@university.edu
+Pwd:
+```txt
+Admin@123
+
+### Student Login
+
+Email:
+```txt
+student@university.edu
+Pwd:
+Student@123
+
+### Key Concepts Used
+React Router :
+ The app uses React Router DOM for public, authentication, admin, and student routes.
+
+Protected Routes :
+ Routes are protected based on user role. Admin users can access admin pages, while student users can access only student  pages.
+
+Context API : 
+ Context API is used for authentication state and theme state so the data can be shared across the application without passing props manually.
+
+Local Storage :
+Local Storage is used to save:
+Logged-in user session
+Selected theme
+Mock ERP records
+Demo data
+Theme System
+The app includes multiple themes and stores the selected theme in Local Storage.
+
+Command Palette :
+ Press Ctrl + K to open a command palette for quick navigation across pages and modules.
+
+### Project Highlights
+Enterprise-style UI
+Clean dashboard layouts
+Realistic university ERP data
+Reusable components
+Role-based access control
+Responsive design
+Production build support
+No backend required
+Future Enhancements
+Backend API integration
+Real database support
+PDF and Excel exports
+Real-time notifications
+Advanced analytics
+Admin audit logs
+Student document upload
+Payment gateway integration
+
+### Author
+Created by Sai Tanishka as a complete React University ERP Portal project.
